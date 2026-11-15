@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.9.2]
+
+### Changed
+
+- Remove unnecessary comments from various components for cleaner code.
+
 ## [0.9.1]
 
 ### Fixed
