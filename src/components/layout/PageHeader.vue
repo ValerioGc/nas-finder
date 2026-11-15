@@ -27,7 +27,6 @@ const selectedTheme = computed<AppTheme>({
 
 <template>
   <header class="page_header" data-testid="page_header">
-    <!-- Theme selector -->
     <div class="header_control">
       <span
         class="icon control_icon"
@@ -45,7 +44,6 @@ const selectedTheme = computed<AppTheme>({
       ></span>
     </div>
 
-    <!-- Language selector -->
     <div class="header_control">
       <span
         class="icon control_icon"

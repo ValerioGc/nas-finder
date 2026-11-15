@@ -56,7 +56,6 @@ function confirmConnection() {
 
       <tbody>
         <tr v-for="device in devices" :key="device.id" data-testid="nas_row">
-          <!-- Device name column -->
           <td class="device_name">
             <span class="device_symbol">
               <span
@@ -68,13 +67,11 @@ function confirmConnection() {
             {{ device.name }}
           </td>
 
-          <!-- Device address column -->
           <td>
             <span class="address_text">{{ device.address }}</span>
             <small>{{ deviceUrl(device) }}</small>
           </td>
 
-          <!-- Device status column -->
           <td>
             <span
               class="status_badge"
@@ -95,7 +92,6 @@ function confirmConnection() {
             </span>
           </td>
 
-          <!-- Actions column -->
           <td>
             <div class="row_actions">
               <a

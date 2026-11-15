@@ -2,8 +2,6 @@
 
 import { onBeforeUnmount, onMounted, ref, useId } from 'vue';
 import { useI18n } from '@/i18n/i18n';
-const { t } = useI18n();
-
 import closeIcon from '@/assets/icons/close.svg?no-inline';
 
 interface Props {
@@ -11,6 +9,8 @@ interface Props {
 }
 
 defineProps<Props>();
+
+const { t } = useI18n();
 
 const emit = defineEmits<{ close: [] }>();
 
@@ -47,7 +47,6 @@ onBeforeUnmount(() => {
         </button>
       </div>
 
-      <!-- Modal body -->
       <div class="modal_body"><slot /></div>
     </dialog>
   </Teleport>

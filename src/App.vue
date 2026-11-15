@@ -44,7 +44,6 @@ onMounted(() => {
     <TitleBar />
 
     <main class="view" data-testid="main_view">
-      <!-- Page introduction -->
       <div class="page_intro">
         <div class="intro_copy">
           <span class="eyebrow">
@@ -59,13 +58,10 @@ onMounted(() => {
           <p class="body_copy">{{ t('appDescription') }}</p>
         </div>
 
-        <!-- Page header -->
         <PageHeader />
       </div>
 
-      <!-- Devices panel -->
       <section class="devices_panel" aria-labelledby="saved_title" :aria-busy="refreshing">
-        <!-- List header -->
         <div class="list_header">
           <div>
             <h2 id="saved_title">
@@ -75,7 +71,6 @@ onMounted(() => {
             <p class="body_copy">{{ t('savedDescription') }}</p>
           </div>
 
-          <!-- List actions -->
           <div class="list_actions">
             <button class="secondary_button" :disabled="busy" @click="refresh()">
               <CommonSpinner v-if="refreshing" />
@@ -101,10 +96,8 @@ onMounted(() => {
           </div>
         </div>
 
-        <!-- Error message -->
         <p v-if="pageError" class="error_message" role="alert">{{ errorText(pageError) }}</p>
 
-        <!-- Saved devices table -->
         <CommonTable
           v-if="saved.length"
           :devices="saved"
@@ -115,7 +108,6 @@ onMounted(() => {
           @confirm="confirmEndpoint"
         />
 
-        <!-- Empty state -->
         <div v-else class="empty_state">
           <div class="empty_symbol">
             <span
@@ -138,7 +130,6 @@ onMounted(() => {
         </div>
       </section>
 
-      <!-- Footer -->
       <footer>
         <span class="network_hint">
           <span
@@ -149,7 +140,6 @@ onMounted(() => {
           {{ t('localNetworkHint') }}
         </span>
 
-        <!-- Found devices count -->
         <button v-if="scanned" class="found_count" @click="showSearchModal = true">
           {{ t('foundCount') }}
           <span>{{ found.length }}</span>
@@ -157,7 +147,6 @@ onMounted(() => {
       </footer>
     </main>
 
-    <!-- Search NAS Modal -->
     <SearchNasModal
       v-if="showSearchModal"
       :devices="found"

@@ -46,7 +46,6 @@ function submit() {
   <CommonModal :title="t('searchTitle')" @close="emit('close')">
     <p class="body_copy description">{{ t('searchDescription') }}</p>
 
-    <!-- Manual NAS address input -->
     <form @submit.prevent="submit">
       <label for="nas_address">
         {{ t('manualAddress') }}
@@ -75,17 +74,14 @@ function submit() {
       <p id="address_hint" class="hint">{{ t('manualHint') }}</p>
     </form>
 
-    <!-- Error message -->
     <p v-if="error" class="error_message" role="alert">{{ errorText(error) }}</p>
 
     <section class="results" :aria-busy="busy" :aria-label="t('resultsTitle')">
-      <!-- Search in progress -->
       <output v-if="busy" class="empty_state search_progress">
         <CommonSpinner />
         <span>{{ t('searching') }}</span>
       </output>
 
-      <!-- Results section -->
       <template v-else-if="devices.length">
         <div class="results_header">
           <h3>{{ t('resultsTitle') }}</h3>
@@ -102,7 +98,6 @@ function submit() {
         />
       </template>
 
-      <!-- Empty results -->
       <div v-else-if="!error" class="empty_state empty_results">
         <span
           class="icon"

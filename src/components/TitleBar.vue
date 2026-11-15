@@ -25,7 +25,6 @@ async function windowCommand(command: string) {
 
 <template>
   <header class="titlebar" data-testid="titlebar">
-    <!-- App identity -->
     <div
       class="titlebar_identity"
       @mousedown.left="windowCommand('start_window_dragging')"
@@ -35,7 +34,6 @@ async function windowCommand(command: string) {
       <span>{{ t('appTitle') }}</span>
     </div>
 
-    <!-- Window controls -->
     <div class="window_controls">
       <button
         class="icon_button"
@@ -68,7 +66,6 @@ async function windowCommand(command: string) {
       </button>
     </div>
 
-    <!-- Window error -->
     <p v-if="failed" class="window_error" role="alert">{{ t('windowError') }}</p>
   </header>
 </template>

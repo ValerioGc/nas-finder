@@ -1,3 +1,5 @@
+//! Local NAS discovery over UDP 39877, answered by the wizard or gateway when enabled.
+
 use crate::system_command;
 use serde::{Deserialize, Serialize};
 use std::{
@@ -18,6 +20,7 @@ pub struct NasDevice {
     pub id: String,
     pub name: String,
     pub address: Ipv4Addr,
+    /// The port of the web page, HTTPS when `secure`.
     pub port: u16,
     pub secure: bool,
     pub configured: bool,
