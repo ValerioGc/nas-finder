@@ -8,8 +8,7 @@ export default {
   searchNas: 'Ricerca NAS',
   refresh: 'Aggiorna stato',
   searchTitle: 'Ricerca nella rete',
-  searchDescription:
-    'Rilevamento dei NAS con il rilevamento in rete attivo, anche prima della configurazione',
+  searchDescription: 'NAS con rilevamento in rete attivo e NAS ancora da configurare',
   refreshing: 'Aggiornamento in corso',
   savedDescription: 'Accesso e stato dei dispositivi memorizzati',
   networkLabel: 'Rete locale',
@@ -18,7 +17,7 @@ export default {
   searchIdleDescription:
     'Rilevamento automatico nella rete locale o tramite un indirizzo IPv4 specifico',
   noResultsDescription:
-    'Il rilevamento richiede una connessione alla stessa rete. Un NAS già configurato risponde solo con il rilevamento in rete attivo in Security Center',
+    'La ricerca richiede la stessa rete locale. Un NAS già configurato risponde solo con il rilevamento in rete attivo nel Centro sicurezza',
   resultsTitle: 'Dispositivi rilevati',
   searching: 'Ricerca in corso',
   noResults: 'Nessun NAS trovato',
@@ -42,25 +41,23 @@ export default {
   italian: 'Italiano',
   english: 'Inglese',
   manualAddress: 'Indirizzo IPv4',
-  manualHint:
-    'Senza indirizzo la ricerca avviene nella rete locale. Un indirizzo specifico consente il rilevamento anche quando la ricerca automatica non trova il NAS',
+  manualHint: 'Senza indirizzo la ricerca riguarda tutta la rete locale',
   localNetworkHint: 'Rilevamento IPv4 nella rete locale',
   foundCount: 'NAS trovati',
   windowMinimize: 'Minimizza',
   windowMaximize: 'Ingrandisci o ripristina',
   windowError: 'Comando della finestra non disponibile',
   errorInvalidAddress: 'Indirizzo IPv4 privato o locale non valido',
-  errorNetworkUnavailable: 'Ricerca non disponibile. Connessione di rete non raggiungibile',
+  errorNetworkUnavailable: 'Ricerca non disponibile, connessione di rete assente',
   errorBusy: 'Operazione già in corso',
-  errorStorageUnavailable:
-    'Elenco dei NAS non accessibile. Lettura o scrittura dell’elenco non disponibile',
+  errorStorageUnavailable: 'Lettura o scrittura dell’elenco dei NAS non riuscita',
   errorInvalidDevice: 'NAS non più disponibile. È necessario aggiornare lo stato dei dispositivi',
   errorBrowserUnavailable: 'Avvio del browser non disponibile',
   endpointChanged: 'Collegamento cambiato',
   confirmEndpoint: 'Conferma collegamento',
   confirmEndpointTitle: 'Conferma collegamento NAS',
   confirmEndpointDescription:
-    'Il collegamento di questo NAS è cambiato. Verifica che il nuovo indirizzo appartenga al tuo dispositivo prima di confermare.',
+    'Il collegamento di questo NAS è cambiato. Prima della conferma è necessario verificare che il nuovo indirizzo appartenga al NAS.',
   previousEndpoint: 'Collegamento salvato',
   newEndpoint: 'Nuovo collegamento',
   errorEndpointChanged: 'Il collegamento del NAS è cambiato. È necessaria una nuova conferma.',
