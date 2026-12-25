@@ -6,9 +6,10 @@ import { stripTestIds, stripTestIdsNodeTransform } from './scripts/build/strip-t
 import { bundleReport } from './scripts/build/bundle-report.ts';
 
 import combineSelectors from 'postcss-combine-duplicated-selectors';
-import { purgeCSSPlugin } from '@fullhuman/postcss-purgecss';
+import purgeCSSPlugin from '@fullhuman/postcss-purgecss';
 import autoprefixer from 'autoprefixer';
 import cssnano from 'cssnano';
+import defaultPreset from 'cssnano/presets/default';
 
 export const commonConfig: UserConfig = {
   plugins: [vue()],
@@ -48,7 +49,7 @@ export function frontendConfig(command: 'build' | 'serve'): UserConfig {
                   ],
                   defaultExtractor: (content) => content.match(/[\w-/:]+(?<!:)/g) ?? [],
                 }),
-                cssnano({ preset: 'default' }),
+                cssnano({ preset: defaultPreset }),
               ]
             : []),
         ],
