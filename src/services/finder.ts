@@ -20,7 +20,6 @@ async function command<T>(name: string, args?: Record<string, unknown>): Promise
   return invoke<T>(name, args);
 }
 
-// Finder service commands for interacting with NAS devices
 export const listSaved = () => command<NasDevice[]>('list_saved');
 export const discoverNas = (target = '') =>
   command<NasDevice[]>('discover_nas', { target: target.trim() || null });

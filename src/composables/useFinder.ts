@@ -29,13 +29,6 @@ export function useFinder() {
   const saved = computed(() => devices.value.filter((device) => device.saved));
   const found = computed(() => devices.value.filter((device) => device.online));
 
-  /**
-   * Runs the specified action within the context of the finder operation, handling busy state, errors, and operation type.
-   * @param action - The asynchronous action to execute within the finder operation.
-   * @param kind - The type of finder operation being performed.
-   * @param context - The context in which the operation is executed, either 'page' or 'search'.
-   * @returns A promise that resolves when the action completes or rejects if an error occurs.
-   */
   async function run(
     action: () => Promise<void>,
     kind: NonNullable<typeof operation.value>,
@@ -58,11 +51,7 @@ export function useFinder() {
     }
   }
 
-  /**
-   * Discovers NAS devices on the network based on the provided target address and discovery kind.
-   * @param target - The target NAS address to discover.
-   * @param kind - The kind of discovery action, either 'refresh' or 'search'.
-   */
+  /** `target` is an address to ask directly, `kind` tells a refresh from a search. */
   async function discover(target: string, kind: 'refresh' | 'search') {
     await run(
       async () => {
